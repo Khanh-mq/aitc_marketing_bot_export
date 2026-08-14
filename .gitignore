@@ -1,0 +1,24 @@
+# OpenClaw agent runtime state -- contains live secrets (Telegram bot token,
+# Anthropic API key, 9router gateway/API keys) plus chat history/session data
+# and inbound media. Never push this. The agent's editable workspace has been
+# split out into workspace/ (see below) so it can be tracked in git.
+.openclaw/
+
+# 9router DB export -- contains LLM provider API keys.
+vol-backup/
+
+# VPS setup notes -- has a real Facebook App ID + App Secret hardcoded in the
+# example command in section G. Redact those two values before ever tracking
+# this file; until then, keep it out of git entirely.
+SETUP-VPS-MOI.md
+
+# --- workspace/ (agent workspace, mounted into .openclaw at runtime) ---
+# Secrets that live inside the workspace tree.
+workspace/pages.json
+workspace/skills/facebook-poster/.env
+workspace/skills/facebook-poster/.fb_user_token
+
+# Runtime/generated data, not source -- inbound user uploads (binary, can get
+# large) and Python bytecode cache.
+workspace/media/
+workspace/**/__pycache__/

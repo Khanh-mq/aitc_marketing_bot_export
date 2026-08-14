@@ -1,0 +1,10 @@
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L9] User: xin chao bạn
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L10] Assistant: Xin chào, mình là AITC Marketing. Bạn muốn tạo bài đăng mới chứ?
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L11] User: tôi muốn đăng bài với nội dung xin chào mọi người, không cần ảnh , hashtag xinchao , đăng ngay bây giờ
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L20] Assistant: Tóm tắt thông tin bài đăng: - Nội dung: "xin chào mọi người #xinchao" - Ảnh: Không - Thời gian: Đăng ngay bây giờ Bạn xác nhận đăng, sửa lại, hay huỷ bỏ phiên này?
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L21] User: xác nhận
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L28] Assistant: Đăng bài thất bại: thiếu thư viện Python `requests`, và cài tự động không thành công do môi trường bị giới hạn. Phiên đã kết thúc.
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L29] User: tôi muốn đăng bài với nội dung xin chào mọi người, không cần ảnh , hashtag xinchao , đăng ngay bây giờ
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L35] Assistant: Đang ở chế độ test. Tóm tắt thông tin bài đăng: - Nội dung: "xin chào mọi người #xinchao" - Ảnh: Không - Thời gian: Đăng ngay bây giờ Bạn xác nhận đăng, sửa lại, hay huỷ bỏ phiên này?
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L36] User: xác nhận
+[aitc_marketing_bot/sessions/aitc_marketing_bot/8b383da2-d4c6-4e9e-84a2-6f1dfe61b200.jsonl#L47] Assistant: Đăng bài thất bại: access token Facebook đã hết hạn. Phiên đã kết thúc.

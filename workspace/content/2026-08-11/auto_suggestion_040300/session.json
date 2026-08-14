@@ -1,0 +1,10 @@
+{
+  "telegram_chat_id": "auto_suggestion",
+  "telegram_username": "system",
+  "started_at": "2026-08-11 04:03:00",
+  "type": "auto_suggestion",
+  "input_summary": "An toàn khi lái xe mùa mưa bão cùng xe điện VinFast.",
+  "output": "Chưa thể tạo được ảnh minh hoạ do chưa cấu hình GEMINI_API_KEY.",
+  "status": "failed",
+  "error": "Missing API key in environment or .env file."
+}
